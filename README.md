@@ -3,7 +3,11 @@
 
 <!-- SHIV COMPUTER CENTER -->
 
-<img width="100%" src="assets/shiv-computer-center-banner.webp" alt="Shiv Computer Center Banner"/>
+<img
+  width="100%"
+  src="https://raw.githubusercontent.com/rahulchauhan-code/shiv-computer-center/main/assets/shiv-computer-center-banner.webp"
+  alt="Shiv Computer Center Banner"
+/>
 
 # SHIV COMPUTER CENTER
 
@@ -124,9 +128,9 @@ Our aim is to provide reliable technical solutions for individuals, homes and bu
 
 ### 📍 BUSINESS ADDRESS
 
-**Near Purana Thakur Ji Mandir,**
+**New Rotary Chowk,**
 
-**Manesar, Gurugram, Haryana, India**
+**Baddi, Himachal Pradesh**
 
 <br/>
 
