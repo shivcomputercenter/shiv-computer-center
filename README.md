@@ -1,131 +1,165 @@
-# Shiv Computer Center - Official Website
 
-Welcome to the official GitHub repository for **Shiv Computer Center**, a professional computer hardware, IT support, and CCTV service center located in Baddi, Himachal Pradesh.
+<div align="center">
 
-## 🏢 About Us
+<!-- SHIV COMPUTER CENTER -->
 
-**Shiv Computer Center** is a trusted local technology service provider offering comprehensive solutions for:
-- Computer Hardware & Networking
-- Branded & Assembled PCs
-- CCTV Camera Installation, Repair & Maintenance
-- Printer & Laptop Repair
-- System Updates & Maintenance
-- Data Recovery Services
-- AMC (Annual Maintenance Contract) Services
-- Cartridge & Toner Refilling
-- Fiber Splicing
-- Professional IT Support
+<img width="100%" src="assets/shiv-computer-center-banner.webp" alt="Shiv Computer Center Banner"/>
 
-**Location:** Near Rotary Chowk, Sai Road, Baddi, Himachal Pradesh - 173205
+# SHIV COMPUTER CENTER
 
-## 📱 Contact Information
+### COMPUTER HARDWARE | NETWORKING | CCTV | PRINTERS
 
-- **WhatsApp:** 99277-27294
-- **Phone:** 83519-91141
-- **Email:** shivcomputercenter6@gmail.com
+**Your Trusted Partner for Computer Hardware & Technical Services**
 
-## 🌐 Website
+<br/>
 
-This repository contains the source code for our professional business website, deployed as a static site for fast, reliable performance.
+<img src="https://img.shields.io/badge/Computer-Hardware-0755C9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Networking-Solutions-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CCTV-Installation-0369A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Repair-Maintenance-0EA5E9?style=for-the-badge"/>
 
-## 📁 Repository Structure
+<br/><br/>
 
-```
-shiv-computer-center/
-├── index.html              # Homepage
-├── services.html           # Services page
-├── contact.html            # Contact page
-├── css/
-│   ├── style.css          # Main stylesheet
-│   └── responsive.css     # Mobile/responsive styles
-├── js/
-│   ├── main.js            # Main JavaScript
-│   └── navigation.js      # Navigation functionality
-├── assets/
-│   ├── logo/
-│   │   └── favicon.ico    # Website favicon
-│   ├── images/
-│   │   └── hero-bg.jpg    # Hero section background
-│   └── icons/             # Service icons
-├── .github/
-│   └── copilot-instructions.md  # AI assistance guidelines
-└── README.md              # This file
-```
+**Reliable Technology. Professional Service. Trusted Support.**
 
-## 🎯 Features
-
-✅ **Fully Responsive Design** - Optimized for mobile, tablet, and desktop
-✅ **Professional Layout** - Modern corporate design with clear hierarchy
-✅ **Fast Loading** - Optimized assets and clean HTML/CSS
-✅ **SEO Optimized** - Proper meta tags, structured content, and semantic HTML
-✅ **Accessibility** - WCAG compliance with proper ARIA labels and semantic structure
-✅ **Direct Contact Options** - Call Now and WhatsApp buttons for easy customer engagement
-✅ **Location Integration** - Google Maps integration for physical location
-✅ **Service Showcase** - Professional service cards with detailed information
-✅ **Clear Navigation** - Intuitive menu structure for easy browsing
-
-## 🛠️ Technology Stack
-
-- **HTML5** - Semantic markup
-- **CSS3** - Modern styling with Flexbox/Grid
-- **Vanilla JavaScript** - Lightweight interactivity (no dependencies)
-- **Responsive Design** - Mobile-first approach
-
-## 📝 Content Guidelines
-
-When updating content, please note:
-- All services, certifications, and awards are factual and verified
-- No fictional customer numbers or fabricated testimonials
-- Use only business information from official sources
-- Maintain professional tone throughout
-- Keep all contact information current
-
-## 🚀 Getting Started
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/shivcomputercenter/shiv-computer-center.git
-   cd shiv-computer-center
-   ```
-
-2. **View the website locally:**
-   - Open `index.html` in your web browser
-   - Or use a local development server:
-     ```bash
-     python -m http.server 8000
-     # Then visit http://localhost:8000
-     ```
-
-3. **For deployment:**
-   - Use GitHub Pages (recommended)
-   - Or any static hosting service (Netlify, Vercel, etc.)
-
-## 📋 Maintenance
-
-Refer to `.github/copilot-instructions.md` for detailed guidelines on:
-- Content updates
-- Design consistency
-- Code standards
-- Testing procedures
-- Performance optimization
-
-## 📊 Performance Targets
-
-- **Page Load Time:** < 3 seconds
-- **Mobile Optimization:** 90+ Lighthouse score
-- **SEO Score:** 90+ Lighthouse score
-- **Accessibility Score:** 90+ Lighthouse score
-
-## 📄 License
-
-This repository contains proprietary content for Shiv Computer Center. 
-All rights reserved.
-
-## 📞 For Website Updates
-
-Contact the development team to request changes, report issues, or add new features to this website.
+</div>
 
 ---
 
-**Last Updated:** September 2026
-**Status:** ✅ Active and Maintained
+<h2 align="center">◈ ABOUT SHIV COMPUTER CENTER</h2>
+
+Welcome to **SHIV COMPUTER CENTER**, your destination for computer hardware, networking solutions, CCTV systems, printer services and technical support.
+
+We deal in computer hardware, branded and assembled PCs, networking, CCTV camera installation and repair, laptop and printer repair, system updates, data recovery and maintenance services.
+
+Our aim is to provide reliable technical solutions for individuals, homes and businesses.
+
+---
+
+<h2 align="center">◈ OUR SERVICES</h2>
+
+<div align="center">
+
+| Service Category | Services Offered |
+|:---|:---|
+| 💻 Computer Hardware | Computer hardware, branded PCs and assembled PCs |
+| 🌐 Networking | Computer networking solutions |
+| 📹 CCTV Solutions | CCTV camera installation, repair and maintenance |
+| 🖨️ Printer Services | Printer repair and maintenance |
+| 💻 Laptop Services | Laptop repair and system updates |
+| 💾 Data Services | Data recovery |
+| 🔧 Maintenance | Annual Maintenance Contracts (AMC) |
+| 🖨️ Cartridge Services | Cartridge and toner refilling |
+| 🔌 Fiber Services | Fiber splicing |
+
+</div>
+
+---
+
+<h2 align="center">◈ OUR PRODUCT & SERVICE CATEGORIES</h2>
+
+<div align="center">
+
+### COMPUTER HARDWARE
+
+<img src="https://img.shields.io/badge/Branded-PCs-0755C9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Assembled-PCs-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hardware-Networking-0369A1?style=flat-square"/>
+
+### CCTV CAMERA SOLUTIONS
+
+<img src="https://img.shields.io/badge/New-Camera_Installation-0755C9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Camera-Repair-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/CCTV-Maintenance-0369A1?style=flat-square"/>
+
+### PRINTER & LAPTOP SERVICES
+
+<img src="https://img.shields.io/badge/Printer-Repair-0755C9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Toner-Refilling-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Laptop-Maintenance-0369A1?style=flat-square"/>
+
+</div>
+
+---
+
+<h2 align="center">◈ WHY CHOOSE SHIV COMPUTER CENTER?</h2>
+
+- Computer hardware and networking services.
+- Branded and assembled computer solutions.
+- CCTV camera installation and repair.
+- Printer and laptop maintenance.
+- Data recovery and system updates.
+- Cartridge and toner refilling.
+- Fiber splicing services.
+
+**One Place for Your Computer, Networking & CCTV Requirements.**
+
+---
+
+<h2 align="center">◈ CONTACT INFORMATION</h2>
+
+<div align="center">
+
+### MR. VIPIN THAKUR
+
+<br/>
+
+<a href="https://wa.me/919927727294">
+<img src="https://img.shields.io/badge/WhatsApp-99277--27294-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="tel:7505047262">
+<img src="https://img.shields.io/badge/Phone-7505047262-0755C9?style=for-the-badge&logo=phone&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<a href="mailto:Shivcomputercenter6@gmail.com">
+<img src="https://img.shields.io/badge/Email-Shiv_Computer_Center-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 📍 BUSINESS ADDRESS
+
+**Near Purana Thakur Ji Mandir,**
+
+**Manesar, Gurugram, Haryana, India**
+
+<br/>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Purana+Thakur+Ji+Mandir+Manesar+Gurugram">
+<img src="https://img.shields.io/badge/Find_Our_Location-Google_Maps-34A853?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<h2 align="center">◈ GET IN TOUCH</h2>
+
+<div align="center">
+
+**Need computer hardware, networking, CCTV installation or repair services?**
+
+Contact SHIV COMPUTER CENTER for your technical requirements.
+
+<br/>
+
+<a href="https://wa.me/919927727294">
+<img src="https://img.shields.io/badge/CONTACT_US_ON_WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### SHIV COMPUTER CENTER
+
+**Your Technology. Our Service.**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0755C9,100:020617&height=120&section=footer"/>
+
+</div>
